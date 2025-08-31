@@ -1,0 +1,17 @@
+FUNCTION trafick_light()
+        cars_waiting = FALSE
+        INPUT cars_waiting
+        START  
+            SET start_time = CURRENT_TIME  
+            SET duration = 30  
+
+            WHILE (CURRENT_TIME - start_time < duration)  
+            IF cars_waiting = TRUE
+                    PRINT "green"
+                    WAIT 30 SECONDS 
+                ENDIF
+            END WHILE  
+
+        PRINT "RED"
+        END 
+        ENDFUNCTION 

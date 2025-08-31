@@ -1,0 +1,108 @@
+:root{
+--Black: hsl(212, 21%, 14%);
+--Grey: hsl(228, 12%, 48%);
+--Cream: hsl(30, 38%, 92%);
+--White: hsl(0, 0%, 100%);
+--Green_500: hsl(158, 36%, 37%);
+--Green_700: hsl(158, 42%, 18%);
+
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.perfum,.number2, .text_div{
+font-family: Montserrat;
+}
+h1,.number1{
+    font-family: Fraunces;
+    line-height: 1;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--Cream);
+}
+.main_container{
+    display: flex;
+    flex-direction: column;
+}
+.main_container .image_container{
+    background-color: #fff;
+    border-top-right-radius: 1rem;
+    border-top-left-radius: 1rem;
+}
+.main_container .image_container img{
+    width: 100%;
+    height: 100%;
+    border-top-right-radius: 1rem;
+    border-top-left-radius: 1rem;
+}
+.main_container .down_container{
+    padding: 2rem;
+    background-color: var(--White);
+    border-bottom-right-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+}
+.main_container .down_container .perfume{
+    letter-spacing: .5rem;
+    color: var(--Grey);
+    padding-bottom: 0.5rem;
+    font-weight: bold;
+}
+.main_container .down_container .text_div{
+    color: var(--Grey);
+    margin-top: 1rem;
+    margin-bottom: 2rem; 
+}
+.main_container .down_container .price{
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.down_container .price .number1{
+    color: var(--Green_500);
+    font-weight: bold;
+    font-size: 2rem;
+    margin-right: 2rem;
+}
+.down_container .price .number2{
+    color: var(--Grey);
+    text-decoration: line-through;
+}
+.down_container .add_cart{
+    padding: 1rem 4rem 1rem 4rem;
+    background-color:var(--Green_500);
+    color: white;
+    font-size: 1rem;
+    width: 100%;
+    border-radius: 1rem;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.down_container .add_cart:hover{
+    background-color: var(--Green_700);
+}
+
+@media (width>=60rem){
+    body{
+      padding: 12rem 45rem 8rem 45rem;  
+    }
+    .main_container{
+        display: flex;
+        flex-direction: row;
+    }
+    /* .main_container .image_container img[src*="./images/image-product-desktop.jpg"]{
+        display: none;
+    }
+    .main_container .image_container img[src*="./images/image-product-desktop.jpg"]::after{
+        display: block;
+        content: url(./images/image-product-desktop.jpg) no-repeat;
+    } */
+   
+}
+

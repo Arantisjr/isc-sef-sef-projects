@@ -1,0 +1,9 @@
+FUNCTION atm_widrawal(withdraw_amount,balance, atm_cash_available)
+        INPUT withdraw_amount, balance, atm_cash_available
+        IF balance >= withdraw_amount and atm_cash_available >= withdraw_amount and withdraw_amount MOD 10 = 0
+                PRINT "The request amount available"
+                balance = atm_cash_available - withdraw_amount
+                PRINT "Succesful withdrwal, BALANCE ={balance}"
+        ELSE
+                PRINT "The request amount not available"
+        ENDFUNCTION

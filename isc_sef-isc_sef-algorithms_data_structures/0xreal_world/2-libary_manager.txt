@@ -1,0 +1,37 @@
+//creating individual functons for borowing returning books
+
+FUNCTION borowing_book(book_id,available_stock)
+        INPUT book_id
+        IF available_stock > o
+            available_stock = available_stock - 1
+            PRINT "Succesfull borowing"
+        ELSE
+            PRINT "Books not available"
+        ENDIF
+        RETURN available_stock
+        ENDFUNCTION
+
+
+FUNCTION returning_book(book_id,available_stock)
+        INPUT book_id
+        
+            available_stock = available_stock + 1
+            PRINT "Books Succesfull added to stock"
+        
+        RETURN available_stock
+        ENDFUNCTION
+
+
+
+
+
+
+FUNCTION libary_system(action)
+        PRINT "Welcome the libary management system"
+        INPUT action 
+        SWITCH action
+            CASE "borowing"
+                borowing_book()
+            CASE "return"
+                returning_book()
+        ENDFUNCTION

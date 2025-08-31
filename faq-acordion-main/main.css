@@ -1,0 +1,64 @@
+:root{
+    --container_background:hsl(0, 100%, 100%);
+    --body_color:hsl(292, 16%, 49%);
+    --text-color: hsl(275, 100%, 97%);
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+}
+hr{
+    margin-top: 2rem;
+}
+body{
+background-color: var(--body_color);
+height: 100vh;
+position: relative;
+font-family: "Inter", sans-serif;
+}
+body .img_bgc{
+    width: 100%;
+}
+.general_div{
+    padding: 8rem 2rem 8rem;
+}
+.general_div .main_container{
+    padding: 3rem 2rem 3rem;
+    background-color: var(--container_background);
+    position: absolute;
+    top: 11rem;
+    right: 2rem;
+    left: 2rem;
+    border-radius: 1rem;
+
+}
+.general_div .main_container .header{
+    margin-bottom: 1rem;
+    text-align: start;
+}
+.general_div .main_container .header h1{
+    display: inline-block;
+    margin-left: 1.5rem;
+}
+.general_div .main_container .question1,.question2,.question3,.question4{
+    font-weight: bolder;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+.main_container button {
+    border-radius: 10rem;
+    background-color:var(--container_background);
+    height: 2rem;
+}
+.general_div .main_container .answer1, .answer2, .answer3, .answer4{
+color: var(--body_color);
+display: none;
+}
+.text_transform{
+    display: block;
+}

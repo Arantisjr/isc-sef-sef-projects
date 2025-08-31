@@ -1,0 +1,14 @@
+
+DATE
+:2001-03-15
+ACTIVITIES:i worked python
+CHALLENGES:OOP
+REMARKS:good
+--------------------------------------------------
+
+DATE
+:2009-06-20
+ACTIVITIES:coding
+CHALLENGES:bugs
+REMARKS:bad
+--------------------------------------------------

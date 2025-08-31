@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(30, 54%, 90%);
+    font-size: clamp(1rem, .51vw + 1rem, 2vw);
+    line-height: 2;
+}
+h1,h2{
+    line-height: 1.2;
+}
+.container{
+    max-width: 1440px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.image_container{
+max-width:100%;
+height: auto;
+display: block;
+}
+.descriptive_text{
+    padding: 20px;
+    text-align: start;
+    align-items: center;
+}
+.descriptive_text .heading_text{
+    margin-bottom: 30px;
+}
+.descriptive_text .paragraph_text{
+    color:   hsl(30, 10%, 34%);
+    /* font-size: 1em; */
+    overflow-wrap: break-word;
+}
+
+@media (width >= 60em){
+    body{
+        padding: 2em;
+    }
+    .container{
+    border-radius: 2em;
+    padding: 2em;
+
+    }
+    .image_container{
+border-radius: 2em;
+
+    }
+}
+
+.section2{
+    /* padding-left:50px ; */
+
+    line-height: 40px;
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 30px;
+    margin: 30px;
+    overflow-wrap: break-word;
+    line-height: 2em;
+   
+}
+.section2 h2{
+    color: hsl(332, 51%, 32%);
+    padding-top: 20px;
+    padding-left:35px
+}
+.section2 .list{
+    padding-left: 60px;
+    color: hsl(332, 51%, 32%);
+}
+.section2 .list li{
+   color:  hsl(30, 10%, 34%);
+   /* font-size: 1rem; */
+}
+.section2 .list li span{
+    font-weight: bolder;
+}
+.main_content .section3{
+    overflow-wrap: break-word;
+    margin: 1.5em;
+}
+.main_content .section3 h1{
+    color: hsl(14, 45%, 36%);  
+}
+.main_content .section3 .list2{
+    padding-left: 25px;
+    color: hsl(30, 10%, 34%);
+}
+.main_content .section3 .line_break{
+    margin-top: 1.2em;
+    border: .02px solid hsl(30, 10%, 34%);
+}
+.main_content .section4{
+    margin: 1.3em;
+}
+.main_content .section4 h1{
+    color:   hsl(14, 45%, 36%);
+}
+.main_content .section4 .list3{
+    color: hsl(30, 10%, 34%) ;
+    padding-left: 25px;
+    color: hsl(30, 10%, 34%);
+}
+.main_content .section4 .list3 span{
+    font-weight: bolder;
+}
+.main_content .section5{
+    margin: 30px;
+    color:  hsl(30, 10%, 34%);
+}
+.main_content .section5 h1{
+    color:   hsl(14, 45%, 36%);;
+}
+.main_content .section5 .paragraph1{
+    display: flex;
+    justify-content: space-around;
+    /* margin-left: 50px; */
+    border-bottom: 0.5px solid hsl(30, 10%, 34%);
+    padding: 10px;
+
+}
+
+.main_content .section5 .paragraph1 .value {
+    color: hsl(14, 45%, 36%);
+    font-weight: bolder;
+}
+
